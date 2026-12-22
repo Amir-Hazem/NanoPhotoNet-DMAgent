@@ -5,7 +5,7 @@
 - Performs multi-probe dark matter parameter estimation across **gamma-ray**, **cosmic-ray**, **CMB**, datasets.
 
 # Authors
-Amir H. M. Labeb,a Omar A. M. Abdelraoufb,*
+Amir H. M. Labeb,^a Omar A. M. Abdelraouf^b,*
 
 a Department of Physics, Faculty of Science, Qena University (formerly South Valley University), Qena, 83523, Egypt.
 
