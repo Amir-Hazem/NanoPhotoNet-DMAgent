@@ -1,0 +1,24 @@
+{
+  "pinn_offline_pretrain_s": 20.025,
+  "mcmc_2d_2000x4_5sims": {
+    "mean_time_s": 57.882,
+    "rhat_m": 1.0152,
+    "rhat_sv": 1.0158,
+    "ess_m_total": 172.7,
+    "ess_sv_total": 179.1,
+    "acc_rate": 0.4847,
+    "rho": 0.9047
+  },
+  "confirmations": {
+    "hemi_counts_bpos_bneg": [
+      23,
+      31
+    ],
+    "hemi_counts_decpos_decneg": [
+      23,
+      31
+    ],
+    "step4_consistent_sigmav_astro": true,
+    "gls_null_toy_one_sided_sigmav_ge_0": true
+  }
+}

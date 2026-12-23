@@ -1,0 +1,42 @@
+{
+  "runtime_seconds": 52.13,
+  "multiprobe_standalone_ts": {
+    "dSphs_GLS_LW": 8.932674697082422,
+    "AMS02_standalone_ts": 1.0518078807825908,
+    "AMS02_standalone_sv": 2.6584046130497095e-26,
+    "GCE_15pct_sys_ts": 207.7456684353076,
+    "Planck_at_2p2e26": 0.0,
+    "Planck_at_2p78e26": -6.95209759849701
+  },
+  "pinn_2d_mcmc_benchmark": {
+    "mle_mean_time_s": 0.32622642040252686,
+    "pinn_mean_time_s": 0.02021751880645752,
+    "mcmc_2d_mean_time_s": 3.266314649581909,
+    "mle_null_fp_ge9": 0,
+    "pinn_null_fp_ge9": 0,
+    "mle_med_m_rel_err": 0.14185713457893012,
+    "pinn_med_m_rel_err": 0.3150590562831021,
+    "mle_med_sv_rel_err": 0.18968831398557087,
+    "pinn_med_sv_rel_err": 0.43697706559624766,
+    "mcmc_rhat_m_mean": 1.1125565998870863,
+    "mcmc_rhat_sv_mean": 1.118279875423468,
+    "mcmc_ess_m_mean": 13.321218743662048,
+    "mcmc_ess_sv_mean": 12.574050196831609,
+    "mcmc_acc_rate_mean": 0.37666666666666665,
+    "rho_mcmc_2d_mean": 0.834181560107497,
+    "rho_pinn_across_sims": 0.6176150888452556
+  },
+  "collider_2hdma": {
+    "br_h_inv_g0p05": {
+      "m_32.6": 0.6552431244514143,
+      "m_45.0": 0.5060511345634616,
+      "m_60.0": 0.06456191434501918,
+      "m_62.5": 0.0001952885752283313
+    },
+    "hepdata_status": "NO_HEPDATA_REMOVE_FIG7"
+  },
+  "gls_ul95_null_coverage": {
+    "n_null_sims": 200,
+    "ts_ge_2p71_rate": 0.05
+  }
+}
