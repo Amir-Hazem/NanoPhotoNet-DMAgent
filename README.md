@@ -1,4 +1,6 @@
-# Agentic AI and PINNs for Multi-Probe Dark Matter Detection
+# Multi-Probe Indications of ~64 GeV s-Wave Dark Matter via Physics-Informed Agentic AI
+
+Official code, processed datasets, and audit scripts accompanying the **DMAgent** manuscript.
 
 - Reproducible multi-probe dark matter analysis framework implemented in Python (PyTorch, NumPy, and SciPy).
   
@@ -6,12 +8,12 @@
   
 - Performs joint dark matter parameter inference and hypothesis testing using Fermi-LAT/MADHATv2 dwarf spheroidal gamma-ray data alongside cosmic-ray, and CMB relic-density constraints.
 
+
 # Authors
-Amir H. M. Labeb,a Omar A. M. Abdelraoufb,*
+Amir H. M. Labeb<sup>a</sup>, Omar A. M. Abdelraouf<sup>b,*</sup>
 
-a Department of Physics, Faculty of Science, Qena University (formerly South Valley University), Qena, 83523, Egypt.
+<sup>a</sup> Department of Physics, Faculty of Science, Qena University (formerly South Valley University), Qena, 83523, Egypt.
 
-b Engineering Physics and Mathematics Department, Faculty of Engineering, Ain Shams University, Cairo 11535, Egypt.
+<sup>b</sup> Engineering Physics and Mathematics Department, Faculty of Engineering, Ain Shams University, Cairo 11535, Egypt.
 
-
-* Corresponding author. Email address: omar.abdelraouf@eng.asu.edu.eg
+<sup>*</sup> Corresponding author. Email address: omar.abdelraouf@eng.asu.edu.eg
