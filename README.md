@@ -4,10 +4,10 @@
   
 - Combines Physics-Informed Neural Network (PINN) modeling with scripted statistical validation, likelihood, and MCMC audit workflows (`step2`–`step5b`, `audits/`).
   
-- Performs joint dark matter parameter inference and hypothesis testing using Fermi-LAT/MADHATv2 dwarf spheroidal gamma-ray data alongside cosmic-ray, CMB relic-density, and collider constraints.
+- Performs joint dark matter parameter inference and hypothesis testing using Fermi-LAT/MADHATv2 dwarf spheroidal gamma-ray data alongside cosmic-ray, and CMB relic-density constraints.
 
 # Authors
-Amir H. M. Labeb,^a Omar A. M. Abdelraouf^b,*
+Amir H. M. Labeb,a Omar A. M. Abdelraoufb,*
 
 a Department of Physics, Faculty of Science, Qena University (formerly South Valley University), Qena, 83523, Egypt.
 
