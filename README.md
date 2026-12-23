@@ -1,7 +1,9 @@
 # Agentic AI and PINNs for Multi-Probe Dark Matter Detection
 
 - Reproducible multi-probe dark matter analysis framework implemented in Python (PyTorch, NumPy, and SciPy).
+  
 - Combines Physics-Informed Neural Network (PINN) modeling with scripted statistical validation, likelihood, and MCMC audit workflows (`step2`–`step5b`, `audits/`).
+  
 - Performs joint dark matter parameter inference and hypothesis testing using Fermi-LAT/MADHATv2 dwarf spheroidal gamma-ray data alongside cosmic-ray, CMB relic-density, and collider constraints.
 
 # Authors
